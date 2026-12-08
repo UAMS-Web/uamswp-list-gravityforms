@@ -1,5 +1,3 @@
-Written against the unreleased `main` branch.
-
 At the end of this walkthrough you will have the forms table open in Network Admin, listing every Gravity Forms form on every site in the network.
 
 **Note:** the plugin needs a multisite network with Gravity Forms network-activated. Without either, it adds no page and shows an admin notice saying which is missing; see [Troubleshooting](Troubleshooting.md#gravity-forms-is-not-active-in-network-admin).

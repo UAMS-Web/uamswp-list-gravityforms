@@ -1,5 +1,3 @@
-Written against v1.1.1.
-
 Before changing or removing a form, find the pages that show it, so that nothing breaks without warning.
 
 1. Open the forms table: **Network Admin**, **List Gravity Forms**.

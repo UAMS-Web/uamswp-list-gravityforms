@@ -1,5 +1,3 @@
-Written against the unreleased `main` branch.
-
 The forms table is the one page the plugin adds. It lists every form that Gravity Forms reports on each site of the network.
 
 ## The menu item
