@@ -1,5 +1,3 @@
-Written against the unreleased `main` branch.
-
 What the code does on each request, and where the plugin is developed.
 
 ## On each request

@@ -1,5 +1,3 @@
-Written against the unreleased `main` branch.
-
 - [UAMSWP List All Gravity Forms needs a WordPress multisite network](#uamswp-list-all-gravity-forms-needs-a-wordpress-multisite-network)
 - [Gravity Forms is not active in Network Admin](#gravity-forms-is-not-active-in-network-admin)
 - [There is no List Gravity Forms menu item](#there-is-no-list-gravity-forms-menu-item)
