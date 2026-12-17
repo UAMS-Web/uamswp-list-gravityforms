@@ -87,6 +87,29 @@ function gf_list_tests_load_plugin(): array
     bootstrap();
     $bootstrap['ready'] = gf_list_tests_bootstrap_added($before);
 
+    // Asserted here as well as in BootstrapTest: this load runs once per process, so its lines
+    // are covered only by the first test to call it, and a mutation run executes only that test.
+    \expect($bootstrap)->toBe([
+        'not_multisite' => [
+            'not_multisite_notice' => true,
+            'no_gravity_forms_notice' => false,
+            'menu' => false,
+            'functions_loaded' => false,
+        ],
+        'no_gravity_forms' => [
+            'not_multisite_notice' => false,
+            'no_gravity_forms_notice' => true,
+            'menu' => false,
+            'functions_loaded' => false,
+        ],
+        'ready' => [
+            'not_multisite_notice' => false,
+            'no_gravity_forms_notice' => false,
+            'menu' => true,
+            'functions_loaded' => true,
+        ],
+    ]);
+
     // Read with constant(): the plugin file defines these at run time from function calls, which
     // PHPStan does not evaluate, so a bare reference would be reported as an unknown constant.
     GfListTestsLoadRecord::$record = [

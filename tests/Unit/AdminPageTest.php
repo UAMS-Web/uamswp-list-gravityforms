@@ -40,12 +40,14 @@ beforeEach(function (): void {
 });
 
 /**
+ * Sites as WP_Site holds them: `blog_id` is a numeric string.
+ *
  * @param  array<int, int>  $blog_ids
  * @return array<int, object>
  */
 function gf_list_tests_sites(array $blog_ids): array
 {
-    return array_map(fn (int $blog_id): object => (object) ['blog_id' => $blog_id], $blog_ids);
+    return array_map(fn (int $blog_id): object => (object) ['blog_id' => (string) $blog_id], $blog_ids);
 }
 
 /**
