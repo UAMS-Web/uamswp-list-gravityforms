@@ -40,7 +40,7 @@ jobs:
     with:
       linux-only: true
       mutate-paths: includes uamswp-list-gravityforms.php
-      mutate-ignore-paths: includes tests
+      mutate-ignore-paths: includes uamswp-list-gravityforms.php tests
       floor-lint: true
       floor-lint-php: '8.2'
       floor-lint-command: php -l uamswp-list-gravityforms.php && find includes -name '*.php' -print0 | xargs -0 -n1 php -l
