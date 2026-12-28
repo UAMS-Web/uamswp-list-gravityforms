@@ -32,7 +32,7 @@
         "test:refactor": "rector --dry-run",
         "pint": "pint",
         "test:pint": "pint --test",
-        "mutate": "pest --mutate --covered-only --path=includes,uamswp-list-gravityforms.php"
+        "mutate": "pest --mutate --path=includes,uamswp-list-gravityforms.php"
     },
     "scripts-descriptions": {
         "test": "Run the test suite.",
