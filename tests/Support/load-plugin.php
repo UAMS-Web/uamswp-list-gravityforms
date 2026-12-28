@@ -46,7 +46,8 @@ function gf_list_tests_load_plugin(): array
         return GfListTestsLoadRecord::$record;
     }
 
-    $plugin_file = dirname(__DIR__, 2).'/uamswp-list-gravityforms.php';
+    // As PHP writes it in the plugin's own __FILE__: on Windows, with backslashes throughout.
+    $plugin_file = (string) realpath(dirname(__DIR__, 2).'/uamswp-list-gravityforms.php');
 
     if (! defined('WPINC')) {
         define('WPINC', 'wp-includes');

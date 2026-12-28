@@ -36,11 +36,13 @@ permissions:
 jobs:
   # The shared chain. Its checks report as `checks / <job name> (<operating system>)`.
   checks:
-    uses: UAMS-Web/uams-ci-workflows/.github/workflows/ci.yml@v0.30.1
+    uses: UAMS-Web/uams-ci-workflows/.github/workflows/ci.yml@v0.39.6
     with:
-      linux-only: true
+      # The unit tests run on Linux, Windows and macOS; the chain decides which other jobs do
+      # (UAMS-Web/uams-claude-skills#1387).
+      linux-only: false
       mutate-paths: includes uamswp-list-gravityforms.php
-      mutate-ignore-paths: includes tests
+      mutate-ignore-paths: includes uamswp-list-gravityforms.php tests
       floor-lint: true
       floor-lint-php: '8.2'
       floor-lint-command: php -l uamswp-list-gravityforms.php && find includes -name '*.php' -print0 | xargs -0 -n1 php -l
