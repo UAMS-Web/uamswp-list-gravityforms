@@ -65,6 +65,7 @@ function gf_list_admin_page(): void
     foreach ($sites as $site) {
         // `WP_Site::$blog_id` is a numeric string; the per-site lookup takes an integer.
         // This file does not declare strict_types, so the call coerces the string the same way.
+        // owner: @joshdaugherty, review: 2027-01-26
         // @pest-mutate-ignore: RemoveIntegerCast
         $site_id = (int) $site->blog_id;
         $all_forms = array_merge($all_forms, get_gravity_forms_for_site($site_id));
